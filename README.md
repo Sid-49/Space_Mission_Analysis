@@ -1,5 +1,7 @@
 🌌 Space Mission Analysis
 
+Project Name - Beyond Earth
+
 📌 Project Overview
 
 This project focuses on exploring and analyzing space mission data to understand historical space missions, identify patterns, and discover meaningful insights through Exploratory Data Analysis (EDA).
